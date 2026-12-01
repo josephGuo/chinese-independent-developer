@@ -26,6 +26,18 @@
 
 ### 2026 年 11 月 30 号添加
 
+#### jiusi1-cpu - [GitHub](https://github.com/jiusi1-cpu)
+* :white_check_mark: [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0)：约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)
+
+#### Common Room 团队（香港） - [GitHub](https://github.com/yingyeung575)
+* :white_check_mark: [Common Room 預約平台](https://www.common-room.hk)：在香港搜索派对房、活动场地、酒店、游船和私人餐饮空间，可在线预订支持即时确认的酒店或联系场地经营者
+
+#### Yinevg(广州)
+* :white_check_mark: [LifeBadges](https://www.lifebadges.online/)：人生成就收藏网站，把旅行、学习、关系与成长中的重要时刻，变成专属勋章。浏览人生图鉴、收藏成就，生成并分享专属海报
+
+#### JJ - [GitHub](https://github.com/JJsAIhub)
+* :white_check_mark: [Find Remote Jobs](https://findremote.online/)：全球纯远程职位聚合与降噪平台。整合国内外数十个招聘渠道与数百家企业官网信源，前置剔除伪远程、中介代招及限制海外属地的无效职位，提供英文职位中文精译与重点速览，免注册直达雇主官方投递入口
+
 #### zenoven(杭州) - [GitHub](https://github.com/zenoven)
 * :white_check_mark: [PDF Fan](https://pdf.fan/)：免注册在线 PDF 工具箱，可合并、拆分、压缩 PDF，也能预览缩略图，在指定位置插入漏扫的页面，再检查页序后下载；插页和排序在浏览器处理原 PDF
 
@@ -1009,7 +1021,7 @@
 * :white_check_mark: [AIVIZENS](https://aivizens.com/?utm_source=chinese_independent_developer&utm_medium=submission)：中文 AI 日报，每天 5 分钟读完，固定拆解两个一人公司（OPC）案例，附当天 AI 要闻与热门开源工具；免费，邮箱订阅，每期也有独立网页可直接读
 
 #### cena(深圳) - [Github](https://github.com/cena001plus)
-* :white_check_mark: [Pixsolo](https://www.pixsolo.com/)：为 iOS / Android 开发者设计应用商店上架截图的网页工具，打开浏览器即用、无需安装 - [更多介绍](https://www.pixsolo.com/)
+* :white_check_mark: [Pixsolo](https://www.pixsolo.com/)：在线图片设计平台，核心工具是四步做出 App Store / Google Play 上架截图的 App截图套装（150+ 款设备外壳，目前免费导出）；另有 AI 抠图、AI 消除、AI 替换等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具，需登录 - [更多介绍](https://www.pixsolo.com/)
 
 #### zimjin - [Github](https://github.com/zimjin)
 * :white_check_mark: [HD Image Enhancer](https://hdimageenhancer.com/)：免费 AI 图片画质增强工具，放大并锐化模糊照片，无需注册即可使用
@@ -4603,33 +4615,6 @@
 
 #### monsoonw
 * :white_check_mark: [MP3 to Text, TXT & SRT Converter](https://mp3totext.net)：MP3 转文本工具，可将 MP3 转为 TXT 或 SRT（字幕）
-
-### 2026 年 1 月 19 号添加
-
-#### peekaboo(重庆)
-* :white_check_mark: [音频转文字](https://transcribetotext.org/)：即时将音频转换为文字
-
-#### JoyX(深圳)
-* :white_check_mark: [Image To STL](https://imagetostl.io)：将图像转换为 STL 文件以进行3D打印
-
-#### Johnson Zou(武汉)
-* :white_check_mark: [Cowork Skills](https://www.cowork-skills.com/)：收集 Claude Cowork Prompt 模板
-* :white_check_mark: [Figma 打印工具落地页](https://www.printery.app/)：导出 CMYK 色彩模式、出血位、300 DPI 的可直接用于印刷的 PDF 文件
-* :white_check_mark: [Square Face Icon Generator](https://www.squarefaceicongenerator.co/)：生成方形脸图标工具
-
-#### catscai - [Github](https://github.com/catscai)
-* :x: [picfittool.com](https://picfittool.com/)：图片处理网站，支持 App Store、Google Play 上架截图批量处理，证件照处理，通用裁剪、抠图、压缩、水印等功能
-
-### 2026 年 1 月 17 号添加
-
-#### James zhou - [Github](https://github.com/nanobanana-co)
-* :white_check_mark: [sotavideoai.com](https://sotavideoai.com/)：最新的 AI 视频生成模型，创建具有同步音频、对话和效果的逼真且物理准确的视频。
-
-#### wufuliang561 - [Github](https://github.com/wufuliang561)
-* :white_check_mark: [Img2Img.net](https://img-2-img.net/)：AI 图像到图像生成器，支持多种艺术风格转换，如吉卜力、赛博朋克、油画等。
-
-#### Hugh - [博客](https://pixsprout.com/posts)
-* :white_check_mark: [pixsprout.com](https://pixsprout.com/text-to-stamp)：专注于生成复古橡皮印章效果的 AI 工具，支持文字生成印章、图片转印章及自动去底 - [更多介绍](https://pixsprout.com/image-to-stamp)
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
