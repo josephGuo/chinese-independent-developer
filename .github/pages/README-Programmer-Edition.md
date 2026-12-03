@@ -16,6 +16,20 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 3 号添加
+
+#### lixiaoyao8088 - [GitHub](https://github.com/lixiaoyao8088)
+* :white_check_mark: [API.CC 短信超时记录工具](https://lixiaoyao8088.github.io/api-cc-sms-examples/)：在浏览器里记录短信到达延迟，输入等待上限和首次观察到短信的时间，区分按时到达、等待超时和迟到秒数，不上传号码或短信 - [源码](https://github.com/lixiaoyao8088/api-cc-sms-examples/blob/main/docs/index.html)
+
+#### SylarLong - [GitHub](https://github.com/SylarLong)
+* :white_check_mark: [iztro](https://iztro.com)：强类型 TypeScript 紫微斗数排盘与算法库，内置简繁中文、英文、日文、韩文、越南文的星耀与宫位映射，可在 Node.js 与浏览器直接运行，另有 React 组件和 Python 移植版 - [GitHub](https://github.com/SylarLong/iztro)
+
+#### piano505
+* :white_check_mark: [NiceAI](https://niceai.dev/)：AI 大模型 API 中转站，基于 sub2api，一个 Key 调 Claude、GPT、Gemini 等模型；OpenAI 兼容工具填 https://api.niceai.dev/v1 ，Claude Code 填 https://api.niceai.dev ，Gemini 走 /v1beta，人民币按量计费 - [接入文档](https://wiki.niceai.dev/)
+
+#### 0xTaoZ - [GitHub](https://github.com/0xTaoZ), [博客](https://tzheng.dev)
+* :white_check_mark: [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms)：Mac 原生多编程 Agent 协作工作台（Rust + Tauri），把本机已登录的 Claude Code、Codex、Gemini CLI 拉进同一个群聊跨厂商互相审查代码，共享一份本地 Git 追踪的 Markdown 记忆（兼容 `AGENTS.md`）并为每个 Agent 单独记录已读游标，100 轮实测减少 80.9% 输入 Token；沿用现有会员订阅无需购买 API Key，零遥测纯本地运行，Apache-2.0 开源 - [项目介绍](https://tzheng.dev/projects/onebrain/)
+
 ### 2026 年 12 月 2 号添加
 
 #### aiXis - [GitHub](https://github.com/aixisstudio)
@@ -26,6 +40,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 #### l0K1ngg - [GitHub](https://github.com/l0K1ngg)
 * :white_check_mark: [How to Train Your GPT 中文版](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)：大模型入门教程，用 PyTorch 从零手写并训练一个 GPT，每行代码都有中文注释，含 LoRA/QLoRA/DPO 微调
+* :white_check_mark: [no-more-ai](https://github.com/l0K1ngg/no-more-ai)：给 Claude Code 和 Codex 用的中文界面去 AI 味技能，先修中文排版（字重、字距、中英混排、全角标点），再改「赋能」「开启新时代」这类文案、紫色渐变和 emoji 图标，附一个不靠 AI 的检测脚本给页面打分 - [在线演示](https://l0k1ngg.github.io/no-more-ai/)
 
 #### XTikAPI 团队 - [GitHub](https://github.com/xtikapi)
 * :white_check_mark: [XTikAPI](https://xtikapi.com)：面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT） - [开源生态](https://github.com/xtikapi/xtikapi)
