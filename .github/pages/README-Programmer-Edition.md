@@ -16,6 +16,17 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 5 号添加
+
+#### XingLingQAQ - [Github](https://github.com/XingLingQAQ)
+* :white_check_mark: [Uptime Polaris](https://github.com/XingLingQAQ/UptimePolaris)：开源的多合一监控面板与状态页，把网站/服务监控（15+ 协议、多节点共识）、主机探针（CPU/GPU/Docker/月度流量账单）、AI 接口流式测速和公开状态页订阅整合在一个面板里，可 Docker 或 Go 单文件自建，也能部署到 Cloudflare Workers + D1 免费托管，MIT 开源 - [在线演示](https://xinglingqaq.github.io/UptimePolaris/)
+
+#### 李冠翰（台湾） - [Github](https://github.com/guanhanli37-del)
+* :white_check_mark: [云起 Claude Code 远程开发电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_1c7)：浏览器打开即用的 Linux 云桌面，预装 Claude Code、VS Code、Chrome 和拼音输入法，Claude 账号需自备，每人独立账号、文件和 ~/.claude 记忆不丢，出口为台湾家庭宽带 IP；电脑、手机、平板浏览器接着用同一个桌面，免费试用 3 小时，¥20/月起
+
+#### alisen39 - [Github](https://github.com/alisen39)
+* :white_check_mark: [WhatsHot](https://github.com/alisen39/whatshot)：开源热榜聚合服务（Python），把 400 多个网站的热搜、快讯和金价整理成同一种格式，可用命令行、JSON 接口和 RSS 读取，也能接入 AI 助手（MCP），可自行部署
+
 ### 2026 年 12 月 4 号添加
 
 #### GHSaiMo - [GitHub](https://github.com/GHSaiMo)
@@ -275,7 +286,7 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 * :white_check_mark: [gh-pull](https://github.com/shiqicao/gh-pull)：免费、MIT 开源的 GitHub CLI 扩展，在本地浏览器中集中查看多个仓库的 PR，保存搜索与分组，查看堆叠 PR 依赖、CI 状态和已解决／总评审线程数 - [演示视频](https://youtu.be/4LBga5H5Wwk)
 
 #### YKLovePython - [GitHub](https://github.com/YKLovePython)
-* :white_check_mark: [halfsize](https://github.com/YKLovePython/halfsize)：开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 20 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)
+* :white_check_mark: [halfsize](https://github.com/YKLovePython/halfsize)：开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 18 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)
 
 #### 王乐
 * :white_check_mark: [小羊Plus](https://xiaoyangplus.com/)：国内 ChatGPT 代充平台，支持使用 Account ID 充值，无需账号密码，无需验证码，可开正规公司发票，充值失败全额退款
