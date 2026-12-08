@@ -26,6 +26,24 @@
 
 ### 2026 年 12 月 7 号添加
 
+#### 智核工坊 - [GitHub](https://github.com/superbigtomato)
+* :white_check_mark: [改版清单核对](https://afdian.com/item/cc792144f22d11f1b82452540083324c)：把 Excel 或 WPS 里的新旧装配清单粘进离线网页，按装配位置找出改了版号的零件、增减的用量和换掉的料号，导出带原表行号的 Excel；每版最多 2,000 行，标准版一次购买 9.90 元 - [免费输入样例和核对结果](https://gist.github.com/superbigtomato/0cadd1aab7ad299f41dc888f40279d10)
+
+#### git-benson - [GitHub](https://github.com/git-benson)
+* :white_check_mark: [My Advent With Friend](https://myadventwithfriend.com/)：给朋友一起填的线上圣诞倒数日历，手机浏览器可用；创建者分享邀请链接，朋友从 24 扇门里选一天留一条回忆或一个见面计划，可署名也可匿名让收件人猜，经典版免费、免注册
+
+#### EyeBlink
+* :white_check_mark: [Blinna](https://blinna-windows-demo.deed.page/zh-hant.html)：Windows 眨眼提醒工具，读长文时用屏幕四角的柔光提示眨眼；相机可用时在本机检测闭眼并淡出，相机不可用时继续定时提醒，网页可直接比较两种提示效果 - [Microsoft Store](https://apps.microsoft.com/detail/9pbq57xr6m73)
+
+#### lxshwyan - [GitHub](https://github.com/lxshwyan)
+* :white_check_mark: [眠迹 NightLedger](https://github.com/lxshwyan/NightLedger)：早上打开 MacBook，就能看到昨晚合盖期间掉了多少电、后台唤醒了几次；能给每晚标记蓝牙开关状态，还能对比几晚的平均每小时掉电量，报告保存在本机，MIT 开源，适用于 Apple 芯片的 MacBook、需 macOS 14 或更高版本 - [下载 macOS 测试版](https://github.com/lxshwyan/NightLedger/releases/tag/v1.6.0)
+
+#### Fugang Cui - [GitHub](https://github.com/fugangcui), [banktorows](https://github.com/banktorows)
+* :white_check_mark: [Nabfox](https://nabfox.com/)：网页工具，从公开的 TikTok、X（Twitter）、Pinterest、Instagram 和 Facebook 链接保存视频、音频、图片和 GIF；免注册、免安装、免费 - [更多介绍](https://nabfox.com/zh-cn/)
+
+#### ABC 科创咨询团队
+* :white_check_mark: [ABC创业公司](https://abcaiatlasglobal.com/)：美国 AI 创业公司双语档案，可搜索 504 家已完成 A 轮或后续融资、独立未上市的公司，按技术方向和轮次筛查，先看产品解决的问题、购买方和融资出处，免费档案摘要可直接浏览
+
 #### CM-idea - [GitHub](https://github.com/CM-idea/SnowAir)
 * :white_check_mark: [SnowAir](https://github.com/CM-idea/SnowAir)：仅 5M 级轻量化 Windows 效率工具，涵盖截图、录屏、演示、贴图、识别、翻译、剪贴板、图片编辑、晾衣架等功能，纯 C++ 打造，UI 设计简洁现代，可自定义工具栏，支持离线 OCR 和离线翻译，常驻内存 5M 以内（含晾衣架 10M 左右），单文件无需安装
 
@@ -4335,45 +4353,6 @@
 
 #### Rvelamen - [Github](https://github.com/Rvelamen)
 * :white_check_mark: [Octopus](https://github.com/Rvelamen/Octopus)：AI Agent 桌面框架 · 多触手高效协作
-
-### 2026 年 4 月 6 号添加
-
-#### rain(深圳) - [Github](https://github.com/wang1309)
-* :white_check_mark: [seedance2](https://seedances2.org/)：AI 视频生成平台，体验视频生成模型 Seedance
-
-#### wendy7756 - [Github](https://github.com/wendy7756)
-* :white_check_mark: [sipsip.ai](https://www.sipsip.ai/)：支持30+平台视频AI转录并提取摘要，订阅RSS可以每天发送早报
-
-#### my19940202(上海) - [Github](https://github.com/my19940202)
-* :white_check_mark: [banana-PPT](http://ppt.hoduan.com/)：Banana PPT 是一款基于 AI 的原生 PPT 生成工具。从想法到演示文稿，只需一句话。 告别繁琐的手动排版，让 AI 帮你完成设计、配图、配色的全部工作。（基于开源项目banana-slides）
-
-#### Harries - [Github](https://github.com/Harries)
-* :white_check_mark: [yizhan.club](https://www.yizhan.club/)：发现、比较和推荐最新 AI 工具的平台
-
-#### WildMildNull
-* :white_check_mark: [StreamWindow](https://macdev.cn/)：MacOS平台一款全新的3D窗口管理工具，支持漂亮、炫酷的CoverFlow封面流转特效，摩天轮效果和扑克牌洗牌特效等，满足高效办公的同时，也增添更多好玩的操作乐趣。
-* :white_check_mark: [TickTot](https://macdev.cn/ticktot)：专为老师、家长和儿童设计的钟表时间辅助学习工具，指针支持配置不同颜色，指针以动画形式，动态直观地呈现时针走一小格，分针走几格，秒针转几圈的规律。
-
-#### calderbuild - [Github](https://github.com/calderbuild)
-* :white_check_mark: [MeetSpot 聚点](https://meetspot-irq2.onrender.com/)：多人聚会地点智能推荐工具，输入 2-10 人地址，用球面几何算法计算公平中点，AI 评分推荐附近高评分场所，覆盖 350+ 城市，免费使用无需注册。
-
-#### MattCraftsCode - [Github](https://github.com/MattCraftsCode)
-* :white_check_mark: [AI Amazing](https://aiamazing.art)：AI 图像/视频生产平台，面向创作者与团队
-
-### 2026 年 4 月 5 号添加
-
-#### AprDeci - [Github](https://github.com/AprDeci)
-* :white_check_mark: [bili-music](https://github.com/AprDeci/bili-music)：音乐App，基于 bilibili 音源
-
-#### 1996fanrui - [Github](https://github.com/1996fanrui)
-* :white_check_mark: [Agents Sandbox](https://agents-sandbox.com)：AI Agent 安全沙箱，一条命令让 Claude Code、Codex、OpenClaw 等 AI Agent 在完全隔离的容器中以无限制权限运行，宿主机零风险。支持 CLI 和 Python SDK
-
-* :white_check_mark: [Word Counter - 字数统计工具](https://www.primenotepad.com/tools/word-counter)：字数统计工具，可实时统计文本的字数、字符数、句子数等信息
-
-#### Shawn(北京) - [Github](https://github.com/ShawnHacks)
-* :white_check_mark: [Beautyface AI](https://beautyface.app)：AI 图片生成工具，主要定位人像生成，包括职业照、艺术照、风格化、逆向提示词等 - [更多介绍](https://beautyface.app/)
-* :white_check_mark: [AI Onekit](https://aionekit.com)：AI 聚合模型创作平台 - [更多介绍](https://aionekit.com/models)
-  
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
