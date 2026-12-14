@@ -16,7 +16,21 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 程序员版开始于 2019 年 4 月 11 号, 主版面开始于 2018 年 3 月
 -->
 
+### 2026 年 12 月 14 号添加
+
+#### Anagnoraxis
+* :white_check_mark: [Anagnoraxis Shop](https://shop.anagnoraxis.com/)：基于现有商城框架定制和运营的中文订阅商城，提供适合本人账号的 ChatGPT 付费订阅，购买前可对照各套餐的适用条件、办理方式和售后说明
+
+#### ztxtech - [GitHub](https://github.com/ztxtech)
+* :white_check_mark: [ztxexp](https://github.com/ztxtech/ztxexp)：Python 实验管理工具，把每组参数、运行状态和指标存到本地，扩充参数网格时可跳过已成功的组合，再用 pandas 比较新旧结果 - [更多介绍](https://ztxtech.github.io/ztxexp/)
+
 ### 2026 年 12 月 13 号添加
+
+#### zhexusun10 - [GitHub](https://github.com/zhexusun10)
+* :white_check_mark: [Piⁿ](https://github.com/zhexusun10/Pi-n)：开源的 Pi 编程工作台，修 bug 时在对话旁看代码差异、跑测试，跨模块开发时可让多个 Pi 并行改接口和页面，再把改动交给下游任务验证 - [更多介绍](https://github.com/zhexusun10/Pi-n/blob/main/README.zh-CN.md)
+
+#### 沐雪清泽 - [GitHub](https://github.com/muxueqingze)
+* :white_check_mark: [PerchPins](https://perchpins.mythic-emu-4290.chatgpt.site/)：给 Godot 4 用的 AnimatedSprite2D 挂点插件，在检查器里逐帧标出鸟喙、手心等挂点，调换帧序或翻转角色时灯笼、帽子等挂件跟着原图走；基础插件和「夜航」示例免费可商用，批量补点扩展另售
 
 #### mcncarl - [GitHub](https://github.com/mcncarl)
 * :white_check_mark: [SocialBatchAPI](https://socialbatchapi.com/zh)：覆盖 X、YouTube、TikTok、抖音、小红书等 16 个平台的公开社媒数据平台，通过 REST API 或 MCP 批量获取帖子、账号资料、评论和搜索结果，支持视频转写；一次可提交最多 1,000 条帖子链接，先估价，失败项不扣费
