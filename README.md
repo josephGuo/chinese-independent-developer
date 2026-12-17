@@ -32,6 +32,41 @@
 
 ### 2026 年 12 月 17 号添加
 
+#### vuuihc - [GitHub](https://github.com/vuuihc)
+* :white_check_mark: [CleanIP.cc](https://cleanip.cc)：浏览器出口 IP 风险与 ASN 自查工具（Chrome 扩展 + 网页），扩展弹窗只测浏览器这一侧（出口 IP 默认打码、网络类型、ASN 与所属组织、声誉或时区一致性，以及面向 AI 编程/支付等服务的规则型提示分），权限仅 storage 和 cleanip.cc；官网另提供可选免费深审，含完整 WebRTC ICE 检查与「浏览器 vs 终端」双列对照（该对照在官网深审内，不在扩展弹窗里）（免费） - [Chrome 扩展](https://chromewebstore.google.com/detail/fbekddlhpdfaplibaipjaekajkdlkhgi)
+
+#### Sven Shi - [GitHub](https://github.com/SvenShii)
+* :white_check_mark: [猛男相册](https://apps.apple.com/cn/app/id6821314693?pt=127615569&ct=mr1219-1c7&mt=8)：手机选片工具，从一组相似照片中自动挑一张、裁好构图发朋友圈，不加滤镜；原片默认保留，可按需清理；内置示例免费，处理自己的照片需订阅或买断 - [更多介绍](https://machoroll-otters.sageoriole16.chatgpt.site/?lang=zh)
+
+#### Himi - [GitHub](https://github.com/HIMISGOOD)
+* :white_check_mark: [三分熟字幕](https://chromewebstore.google.com/detail/ialajinbcabkjompgcbedlbbaknbfjki?hl=zh-CN)：外语听力练习插件，看 YouTube 时只模糊译文，先听原声，没听懂再悬停核对；也能用 B 站已有字幕练听力
+
+#### Hou Weijun - [GitHub](https://github.com/aaomino233-cmd)
+* :white_check_mark: [Audio Reverser](https://www.audio-reverser.com/)：浏览器本地音频倒放工具，文件不上传，打开网页就能倒放播放
+* :white_check_mark: [Dream Interpreter](https://www.dream-interpreter.app/)：AI 梦境解读工具，根据你写下的梦境做象征性反思，不预测未来、也不做诊断
+* :white_check_mark: [Free Psychic Reading](https://www.free-psychic-reading.app/)：自助三张塔罗解读工具，分别看现状、盲点和下一步，不是真人占卜或健康服务
+
+#### lockeforo - [GitHub](https://github.com/lockeforo)
+* :white_check_mark: [SendMailAs](https://sendmailas.byteloop.me/)：Gmail 网页版浏览器扩展，多个域名的来信转到同一个 Gmail 收件箱后，可在原会话里选择对应的域名地址回复，首个自定义发件地址免费 - [更多介绍](https://sendmailas.byteloop.me/zh/blog/cloudflare-routing-reply-from-gmail/)
+
+#### Foreverse - [GitHub](https://github.com/foreverse-app)
+* :white_check_mark: [Foreverse 新梦](https://foreverse.app)：原生安卓/iOS AI 小说分支续写与手机酒馆 App，导入 EPUB/TXT 可在不改原文的前提下开平行剧情分支，兼容 SillyTavern 角色卡/世界书/预设/正则，支持直连 60+ 模型供应商自带 API Key，无月费订阅 - [免费在线角色卡工具](https://foreverse.app/labs)
+
+#### LanternW(上海) - [GitHub](https://github.com/LanternW)
+* :white_check_mark: [SpokesX](https://www.spokesx.com)：AI 口播与短视频营销工作台，支持用固定形象和声线的可复用虚拟演员或纯提示词制作产品视频，生成前展示精确积分报价并内置发布前人工审阅与本地 MP4 导出，月付套餐 $49 起，另提供 5 款免登录浏览器规划工具 - [免费工具](https://www.spokesx.com/tools)
+
+#### upchr - [GitHub](https://github.com/upchr)
+* :white_check_mark: [猫窝 Meow](https://github.com/upchr/meow)：GPL-3.0 开源跨端影视客户端，手机/电脑/电视/NAS 同源同进度，支持弹幕、直播、个人片库与投屏；导入 TVBox / FongMi / CatVod 源包即可跨端播放 - [下载](https://github.com/upchr/meow/releases/latest)
+
+#### tingjian666-afk - [GitHub](https://github.com/tingjian666-afk)
+* :white_check_mark: [货号出图台 · 单图免费版](https://sku-photo-pair.tingjian666.chatgpt.site/)：给网店卖家做商品图，点一下商品选好裁切位置，或选择白底留边，一次下载 800 × 800 方图和 900 × 1200 竖图；图片在浏览器本地处理，无需登录
+
+#### TranslatorMax - [GitHub](https://github.com/mymark21)
+* :white_check_mark: [Translator Max](https://translatormax.com)：AI 文档翻译工具，支持 PDF、Markdown 与 TXT 文件翻译，覆盖 65+ 语言与 500+ 专业译者，保留原始排版，免费版可直接使用
+
+#### mirad - [GitHub](https://github.com/mirad-tech)
+* :white_check_mark: [Vellora](https://mirad-tech.github.io/vellora/)：开源原生 Markdown 编辑器，打开就是排版好的文档、直接在上面改，F6 一键切源码；默认不联网、无账号无统计，Windows/Linux/macOS 都能用，Windows 安装包约 17MB - [开源仓库](https://github.com/mirad-tech/vellora)
+
 #### liuzhen264 - [GitHub](https://github.com/liuzhen264)
 * :white_check_mark: [Skydive Guide](https://skydiveopenai.com/zh)：Mac 用户可以查 ChatGPT Skydive 的开通条件、跟着步骤设置语音操控，再按 Excel、Finder 等应用复制示例指令。中英文独立指南，免费阅读，与 OpenAI 无隶属关系
 
@@ -3912,65 +3947,6 @@
 
 #### JeremyGDM
 * :white_check_mark: [Image Clipboard](https://www.imageclipboard.xyz/)：免费网页工具，搜索、保存和复制 Discord emoji / sticker 图片链接，支持 JSON 导入导出和多语言
-
-### 2026 年 7 月 8 号添加
-
-#### fanbidog - [Github](https://github.com/fanbidog)
-* :white_check_mark: [OkkMax](https://www.okkmax.com/)：AI API 中转站评测与监测工具，聚合模型纯度、在线率、延迟、价格、用户点评和福利活动 - [更多介绍](https://github.com/fanbidog/okkmax-web)
-
-#### zhouwan9001
-* :white_check_mark: [MusicAura AI](https://musicaura.ai)：AI 音乐生成器，把情绪、场景、歌词或文字提示变成原创歌曲和背景音乐，支持试听和下载
-
-#### alexyuetmout - [Github](https://github.com/alexyuetmout)
-* :white_check_mark: [CraftMusic AI](https://craftmusic.ai/)：AI 音乐和歌词生成器，从提示词、歌词想法或项目需求生成歌曲与纯音乐，支持风格控制、草稿比较和下载
-
-#### andytu8866(深圳) - Github
-* :white_check_mark: [BGChanger - AI 视频背景移除与换脸](https://bgchanger.video)：在浏览器中一键替换或移除视频背景，支持高精度 AI 换脸与基础视频剪辑，无需安装客户端与绿幕
-
-#### axuan(广州)
-* :white_check_mark: [PicText - 图片文字编辑器](https://imagetexteditor.net/)：AI 驱动的图片文本编辑器，检测并替换照片、截图和产品图中的文本，同时保留原始布局和字体
-* :white_check_mark: [Musefy - AI 音乐制作](https://music-generator.net)：将提示词转化为 AI 歌曲、歌词和背景音乐
-
-#### xbaicai0
-* :white_check_mark: [Seedance 2.5](https://seedance25ai.im)：字节跳动推出的 AI 视频生成器，输入提示词生成原生 4K 画质、时长达 30 秒的视频，支持最多 50 个参考输入，免费使用
-
-### 2026 年 7 月 7 号添加
-
-#### xianyu110 - [Github](https://github.com/xianyu110)
-* :white_check_mark: [Gptimage2](https://gptimage2.asia/)：AI 图片生成工具
-
-### 2026 年 7 月 6 号添加
-
-#### 萝卜(杭州) - [WheelPage](https://wheelpage.com/)
-* :white_check_mark: [抛骰子](https://wheelpage.com/dice-roller/)：3D 抛骰子网站，支持多种类型骰子
-
-#### SignalTo Team
-* :white_check_mark: [SignalTo](https://signalto.io/)：TradingView webhook 提醒转发工具，将策略警报自动发送到 Telegram、Discord 和飞书，支持自动重试、投递日志和去重
-
-#### xianyu110 - [Github](https://github.com/xianyu110)
-* :white_check_mark: [Image Prompt Generator](https://image-prompt-generator.com/)：免费 AI 图像提示词生成器和提示词库，支持多模型筛选和提示词生成 - [更多介绍](https://github.com/xianyu110/image-prompt-generator)
-
-#### xianyu110 - [Github](https://github.com/xianyu110)
-* :white_check_mark: [GrokTask](https://trygroktask.asia/)：基于 Grok AI 的智能任务自动化平台，支持定时任务、AI 自动执行、信息收集与分析
-
-#### zxcHolmes - [Github](https://github.com/zxcHolmes)
-* :white_check_mark: [HN 每日精选](https://pageslabs.com/zh)：每日更新 Hacker News 热门话题和讨论，支持多语言
-
-#### Felix - [Github](https://github.com/greek-zzf)
-* :white_check_mark: [Passport Size Photo](https://passportsizephoto.net)：证件照制作工具，上传照片后选择国家/证件预设，预览尺寸、背景和人脸裁剪，下载数字文件或 4x6 打印排版
-
-### 2026 年 7 月 5 号添加
-
-#### Ian(海外)
-* :white_check_mark: [IELTS Writing Checker](https://ieltswritingchecker.org/)：雅思作文批改和辅导
-
-#### my19940202(上海) - [Github](https://github.com/my19940202)
-* :white_check_mark: [黄油单词](https://waiyuka.cc)：背单词工具，免费，每张单词卡配有 AI 插图、单词发音和例句朗读，支持西班牙语、法语、德语、日语
-  
-### 2026 年 7 月 4 号添加
-
-#### Felix - [Github](https://github.com/greek-zzf)
-* :white_check_mark: [Loomet](https://loomet.app/)：网页端串珠图案制作工具，支持图片导入、精准珠子用量统计、真实珠子预览、手机端 Build Mode 和 PDF 导出
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
