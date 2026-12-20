@@ -32,6 +32,32 @@
 
 ### 2026 年 12 月 20 号添加
 
+#### Jacky(上海) - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [DeliveryNote](https://deliverynote.io)：浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用
+
+#### weiwangfds - [GitHub](https://github.com/weiwangfds)
+* :white_check_mark: [Waveform Viewer](https://github.com/weiwangfds/waveform-viewer)：开源离线示波器 CSV 波形查看器，流畅查看数十亿采样点，支持自动测量 / FFT / 触发搜索 / 标注
+
+#### Fann Hoo - [Github](https://github.com/hufanexplore)
+* :white_check_mark: [数据芝士](https://apps.apple.com/cn/app/id6456798232)：CDGA、CDGP 数据治理备考 iOS 应用，案例题可对照原稿补写漏掉的要点，也能从头重答，CDGP 有 25 道免费练习，完整题库与模考一次买断
+
+#### taibaosen - [Github](https://github.com/taibaosen)
+* :white_check_mark: [Editorial Doc Studio](https://taibaosen.github.io/editorial-doc-mcp/)：在线年终汇报与出版级图表工作台，内置 4 套无 AI 味色盘，浏览器本地免费导出 300 DPI PNG、16:9 PPTX 与带公式 Excel，配套 MIT 开源 MCP Server - [开源仓库](https://github.com/taibaosen/editorial-doc-mcp)
+* :white_check_mark: [EHS 年终汇报工作台 2026](https://taibaosen.github.io/ehs-yearend-studio/)：企业安全环保工程师免费工具，纯本地核算 TRIR/LTIR/隐患闭环率与 LEC 四色风险矩阵，一键导出述职 PPTX 和动态公式 Excel 台账 - [开源仓库](https://github.com/taibaosen/ehs-yearend-studio)
+* :white_check_mark: [2026 年终奖个税优化器](https://taibaosen.github.io/yearend-bonus-tax-optimizer/)：年终奖个税全局最优拆分计算器，对比单独计税、合并计税与最优拆分并可视化 6 大多发少拿断崖盲区，浏览器本地处理无需注册 - [开源仓库](https://github.com/taibaosen/yearend-bonus-tax-optimizer)
+
+#### 满堂彩 - [GitHub](https://github.com/zhanghonglinhust-png)
+* :white_check_mark: [满堂彩](https://mantangcai.sassythistle16.chatgpt.site/)：离线年会抽奖工具，按人数打印双联券或粘贴名单，支持主持人与观众分屏、缺席补抽和打印签收单，网页可用示例号码免费试抽，电脑离线版一次购买 9.90 元
+
+#### kitesky - [GitHub](https://github.com/kitesky)
+* :white_check_mark: [IDCD](https://www.idcd.com/zh)：在浏览器里输入网址，对比各地的 Ping 延迟、DNS 解析、网页响应和 SSL 证书，排查为什么部分地区打不开，也能为网站和 API 设置定时监控与异常提醒
+
+#### weiyuan zhou(Seattle) - [GitHub](https://github.com/ayithub)
+* :white_check_mark: [Dubelf](https://dubelf.com/)：网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音
+
+#### aether-quill05 - [GitHub](https://github.com/aether-quill05)
+* :white_check_mark: [TokenBigKing](https://tokenbigking.com)：AI 接口中转站比价，搜模型名就能找 GPT/Claude/Gemini/DeepSeek 等接口哪家便宜，收录 4417 家商家、28212 个模型、256404 条真实去重报价，每 6 小时自动采集更新，方便找接口、比价格 - [数据仓库](https://github.com/aether-quill05/tokenbigking-prices)
+
 #### siuser小伟 - [GitHub](https://github.com/siuserxiaowei)
 * :white_check_mark: [getgiffgaff 海外手机卡工具与指南](https://getgiffgaff.com/)：英国 giffgaff 与海外手机卡独立第三方实用工具站，内置 11 款免费免登录纯本地浏览器工具（国行手机 eSIM/实体卡兼容速查、每 6 个自然月保号日历 .ics 导出、断号风险自查、英国邮编与号码格式化、漫游资费估算等），配套中英双语激活与排障文档，全部数据本地计算不上传 - [11 款免费工具](https://getgiffgaff.com/tools/)
 
@@ -119,7 +145,7 @@
 * :white_check_mark: [PSL Score Test](https://faceanalysis.io/tools/psl-score)：可选完整报告解释七个面部区域的 40 多项测量，在免费评分区间所用的几何指标之外还能看更多面部指标
 
 #### Poppin Cue 团队
-* :white_check_mark: [Poppin Cue](https://www.igrowth.cc/cue)：iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=c1964a31-b156-4a99-a27e-bb7b340c1188&pt=129966164&ct=CueOrganic1217&mt=8)
+* :white_check_mark: [Poppin Cue](https://www.igrowth.cc/cue)：iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=77c5aeb6-fd6e-426c-bbf5-58b7ae7b7612&pt=129966164&ct=CueOrganic1217&mt=8)
 
 #### 一码成名 - [Github](https://github.com/26IMT)
 * :white_check_mark: [一码成名](https://ymacm.cn)：独立开发者产品上架与发现平台，免费上架、不收佣金，新上架送 7 天助推，按推荐榜、新品榜、高分榜和热度榜展示产品
@@ -3867,46 +3893,6 @@
 
 #### Voor AI
 * :white_check_mark: [ImageToSTL.online](https://imagetostl.online/)：免费 PNG/JPG 转 STL 在线工具，浏览器本地生成可 3D 打印模型，支持 logo 挤出、浮雕、lithophane 与钥匙扣，无需注册
-
-### 2026 年 7 月 17 号添加
-
-#### chuo0817
-* :white_check_mark: [XPhotos](https://apps.apple.com/cn/app/xphotos-%E7%85%A7%E7%89%87%E6%95%B4%E7%90%86%E4%B8%8E%E6%B8%85%E7%90%86/id6748490278)：iOS 相册整理工具，按月或随机清理照片、截图和视频，记录整理进度与释放空间，处理完全在本地
-
-#### 晨笙Cearl(北京) - [Github](https://github.com/chess99), [网站](https://cearl.cc)
-* :white_check_mark: [晨笙阅读](https://read.cearl.cc)：书籍解读平台，AI 辅助+人工校审，提炼经典书籍的核心问题、论证框架与实践洞见，支持分类浏览、全文搜索和主题阅读
-
-#### Phaeris - [Github](https://github.com/PhaerisWakfu)
-* :white_check_mark: [太玄OS](https://xuan.phaeris.xyz/)：赛博算命、占卜
-
-#### Terenzzzz(广州) - [Github](https://github.com/terenzzzz), [网站](https://www.terenzzzz.cn/)
-* :white_check_mark: [Stub Lab](https://stub-lab.terenzzzz.cn/)：票根生成工具，上传照片配上标题、日期和编号即可做出可导出的纪念票根
-* :white_check_mark: [AFTERSHOT](https://aftershot.terenzzzz.cn/)：复盘照片的技术与审美表现，含直方图、EXIF、美学评分、视觉显著性与 HDR 模拟
-* :white_check_mark: [Fork & Pour](https://fork-and-pour.terenzzzz.cn/)：把鸡尾酒配方当作代码协作的开源项目，用 JSON 管理配方、用 PR 贡献内容、前端自动展示结果
-
-#### chl(深圳)
-* :white_check_mark: [大字白板](https://bigfont.dnskill.cn/)：跟听障老人交流的小程序，将输入文字放大展示方便老人阅读，支持横竖屏、语音输入和交流历史记录，内容不离开本地
-
-#### chuweixuan2-afk - [Github](https://github.com/chuweixuan2-afk)
-* :white_check_mark: [澄镜塔罗](https://chengjingtarot.xyz/)：沉浸式在线塔罗占卜网站，按问题类型进入 Silver、Flower、Cathedral、Aurora 四套完整视觉场域，支持多牌阵 AI 解读、每日单牌「今日一镜」、镜札回望与隐私分享图，无需注册
-
-#### Mutx163 - [Github](https://github.com/Mutx163)
-* :white_check_mark: [轻屿课表](https://mutx.ccwu.cc)：Android 校园课表 App，深度对接 HyperOS 超级岛与焦点通知，支持 100+ 高校教务导入、情侣课表、WebDAV 云同步与桌面小组件，免费开源无广告 - [查看仓库](https://github.com/Mutx163/mikcb)
-
-#### Fangyuan025 - [Github](https://github.com/Fangyuan025)
-* :white_check_mark: [Chaty](https://chaty.ca)：本地 AI 助手桌面应用（Windows / macOS），大模型在自己电脑上运行，无需 API Key、数据不联网；内置模型商店一键下载开源模型，聊天、识图、语音通话、文档知识库、编程智能体全部离线可用 - [查看仓库](https://github.com/Fangyuan025/Chaty)
-
-#### Byper(西安) - [Github](https://github.com/b-yp)
-* :white_check_mark: [Onin](https://github.com/b-yp/Onin)：macOS 应用启动器，支持应用启动、文件搜索和命令执行，全程无需离开键盘 - [更多介绍](https://onin-app.github.io/Onin/)
-
-#### alphadamn(北京) - [Github](https://github.com/alphadamn)
-* :white_check_mark: [谷物OJ](http://guwu.camluni.cn:3001)：在线评测平台，支持多语言自动评测和竞赛功能
-
-#### Jw(深圳) - [Github](https://github.com/zjwshisb)
-* :white_check_mark: [咖啡奶茶喝什么](https://nckfhsm.com/)：收录国内主流连锁咖啡奶茶品牌饮品和门店数据，小程序版可打卡记录评分
-
-#### AngKernel - [Github](https://github.com/AngKernel)
-* :white_check_mark: [秒折立方](https://foldcube.cn/)：专治行测/公考图形推理里的立体空间题，平面展开图点一下就折成正方体，相对面、相邻面自动标注；截面切割、三视图联动、立体拼合全都能动手转着看，练的不是死记口诀，是真正把「在脑子里转动图形」的能力练出来 — 免费微信小程序，微信搜「秒折立方」即可使用
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
