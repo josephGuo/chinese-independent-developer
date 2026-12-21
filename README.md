@@ -30,7 +30,62 @@
 
 ## 项目列表
 
+### 2026 年 12 月 22 号添加
+
+#### tony-sha - [GitHub](https://github.com/tony-sha)
+* :white_check_mark: [PressPlot](https://tony-sha.github.io/pressplot/)：在浏览器本地粘贴或编辑 CSV，生成 17 类出版级 SVG 图表与 9 套视觉主题，零运行时依赖，MIT 开源，另提供 CLI / MCP / Agent Skill - [GitHub 仓库](https://github.com/tony-sha/pressplot)
+
+#### Floatr
+* :white_check_mark: [Floatr](https://floatr.buzzegg.cn/)：iPhone 悬浮翻译 App，看外语直播和视频时，在其他 App 上方显示实时翻译字幕；Basic 模型在手机上识别和翻译，Pro 模型支持 31 种语言互译，能区分说话人，也能识别多语言混说 - [App Store](https://apps.apple.com/cn/app/id6836658695)
+
+#### 小鹿游学开发者（杭州） - [GitHub](https://github.com/rujianfang-cpu)
+* :white_check_mark: [小鹿游学](https://apps.apple.com/cn/app/id6758926919)：给亲子出游做的 iPhone 语音导览，逛西湖、浙博时可以边走边听故事，孩子对眼前的景物有疑问还能接着问 AI（可免费试听，含内购）
+
+#### Aurevior - [Github](https://github.com/Aurevior)
+* :white_check_mark: [逐票核对](https://check-waybills.pretty-elm-5270.chatgpt.site/)：电商快递费对账工具，在浏览器本地复算首续重和体积重，免费导出 Excel 复核清单，账单无需上传
+
+#### 冰河 - [GitHub](https://github.com/binghe1980)
+* :white_check_mark: [CapyMD](https://capymd.flowlab.im/)：Mac 上的 Markdown 写作工具，用浏览器扩展把网页选段存进本地文库，边写边预览，再排成微信公众号图文（基础编辑免费） - [剪藏实战](https://capymd.flowlab.im/web-clipper/)
+
+#### kaixiaohuo2026-afk - [GitHub](https://github.com/kaixiaohuo2026-afk)
+* :white_check_mark: [抖点红工具箱](https://doudianhong.pages.dev)：本地商家获客工具箱（微信小程序）
+
+#### 徐结华 - [GitHub](https://github.com/allimg9988-creator)
+* :white_check_mark: [xu219.cn](https://xu219.cn)：苹果风 WordPress 个人站，起始页、四张桌面卡片、朋友圈、访客记录一套齐全，单人模式，精心打磨
+
+#### Yong Peng - [GitHub](https://github.com/pybest-ops)
+* :white_check_mark: [CamFaceSwap](https://camfaceswap.com/)：浏览器实时 AI 摄像头换脸工具，无需安装客户端或本地 GPU，可预览摄像头、替换角色、虚拟试穿及风格重绘，支持本地音画同步录制；符合条件的新用户登录后可试用 15 秒，之后按使用时长购买积分
+
+#### 码背单词 - [GitHub](https://github.com/mabeidanci)
+* :white_check_mark: [码背单词](https://www.mabeidanci.com)：面向编程初学者、计算机学生与开发者的编程英语背单词 App（iOS / Android），打通选书、学词、练习与复习完整闭环。收录 420 本词书（覆盖 Python、Java、JS、Git、SQL、AI 等方向，去重 42,283 词），将日常义与程序员释义分层对照，配 14 万+ 多语言代码片段、编程例句朗读及拼写/听力/填空/代码选择练习，支持桌面小组件与睡前听词；提供 16 本免费词书与基础词条内容，完整深度内容可选会员或永久买断 - [420 本词书目录与详细说明](https://github.com/mabeidanci/mabeidanci)
+
+#### niuma - [GitHub](https://github.com/zhangchao3456)
+* :white_check_mark: [墨阵合兵录 · 一弓守三关](https://mozhen-archer.sublimelarch.chatgpt.site/)：汉字塔防小游戏，网页上选一格放弓兵、挑战三张地图，微信完整版还能合兵、拼字请武将
+
 ### 2026 年 12 月 21 号添加
+
+#### Bowen Tu - [GitHub](https://github.com/tuwenbo0120)
+* :white_check_mark: [HtmlDrag](https://htmldrag.com/zh/)：打开即用的在线可视化网页与 HTML 编辑器，直接拖拽、选中并修改现有或 AI 生成的网页内容，支持针对选中区块做局部 AI 精修并导出干净 HTML；同时内置 100 多个免登录免费网页与邮件实用小工具（邮件暗黑模式预览、Gmail 102KB 截断检查、HTML 无障碍检测、CSS 内联化等）。免费可体验，提供按需点数
+
+#### 小川 - [GitHub](https://github.com/qq664663000)
+* :white_check_mark: [免费AI额度雷达](https://free-quota-radar.pages.dev/)：汇总免绑卡免费 AI API 额度清单，逐家标注实测可用或官方证实，写明是否绑卡、重置时间、Base URL 与避坑提示（如默认勾选自动转付费、需先开「免费额度用完即停」），打开即用、无需注册
+
+#### AI987 - [GitHub](https://github.com/yiw58)
+* :white_check_mark: [AI987 照尺](https://ai987.my/photo-check/)：让你在浏览器本机核对报名照的像素、格式和实际字节数，分清“小于 50 KB”和“不超过 50 KB”，照片无需上传
+
+#### Hazen - [GitHub](https://github.com/yy-MAX-HUB)
+* :white_check_mark: [Duet 抖音小红书私信聚合](https://mrjuhe.cn)：面向自媒体运营和客服的网页端私信工作台，注册并绑定自己的抖音、小红书账号后，可在同一收件箱查看与回复两平台多账号私信，按平台、账号和未读状态筛选，现阶段免费开放体验 - [更多介绍及演示截图](https://github.com/yy-MAX-HUB/duet-showcase)
+
+#### 同款团队 - [GitHub](https://github.com/yes-this-app)
+* :white_check_mark: [同款 YesThis](https://tongkuan.app/)：从 1,200 多件作品里挑选海报、演示文稿或互动网页，换成自己的主题，复制创作说明给常用的 AI 助手，也可以按任务查找工具和插件
+
+#### goo-yyh - [GitHub](https://github.com/goo-yyh), [博客](https://www.aioff.dev/zh/products)
+* :white_check_mark: [FixMyPaste](https://fixmypaste.com/zh-cn)：文本清理工具，在浏览器本地修复从 PDF 复制时多出的换行、整理 Excel 单元格或去除富文本格式
+* :white_check_mark: [婚期计算 · Wedding Savior](https://www.weddingsavior.com/)：婚期对比工具，按酒店档期、家人时间和婚俗偏好筛选日期，可并排查看两天各自符合哪些条件
+* :white_check_mark: [孝心事](https://xiaoxinshi.com/)：家庭日历微信小程序，扫码后可记录陪伴、安排家庭待办和设置家人的农历生日
+* :white_check_mark: [Deputy GOAT](https://deputy-goat.com/zh)：足球和篮球历史球员票选，排出心中的前三名，查看谁拿到的第二名选票最多
+* :white_check_mark: [Goatdor](https://goatdor.com/zh)：年度足球和篮球球员评选，球迷分别选出两个项目的前三名，榜单合计球迷和评审积分
+* :white_check_mark: [zihAI](https://www.zihai.dev/)：独立 AI 产品展示平台，可按截图和简介挑选产品，直接打开网站、代码仓库或小程序码
 
 #### ikunjun - [GitHub](https://github.com/ikunjun)
 * :white_check_mark: [BakePrice](https://bakeprice.top/)：面向家庭烘焙者和小型烘焙店的蛋糕定价计算器，输入原料、工时、包装和目标利润率，可查看建议售价、每份价和预计利润，计算器可免费使用
@@ -3758,103 +3813,6 @@
 
 #### Gang Qu - [GitHub](https://github.com/stomeonst)
 * :white_check_mark: [LaunchClear](https://chris-saas-services.stomeonst123.chatgpt.site/zh)：面向小团队的发布验收与数据质检服务站，提供 AI 工作流验收、中英日输出与本地化质检、Excel 与库存数据可靠性冲刺，公开固定范围、价格和交付物
-
-### 2026 年 7 月 30 号添加
-
-#### Alive - [GitHub](https://github.com/Bliveren)
-* :white_check_mark: [CrossGen](https://www.corgnitor.com/products/crossgen)：本地优先的跨平台 AI 图片工作台，一处完成生图、编辑、整理与复用；安装后还可通过 JSON CLI 和 MCP 让 Codex、Claude Code、Cursor 等 Agent 调用同一套工作流 - [源码](https://github.com/Bliveren/CrossGen)
-
-#### Aaron - [GitHub](https://github.com/AAAAaron)
-* :white_check_mark: [童伴绘本](https://xingye.site)：AI 定制亲子绘本平台，从家庭故事生成适龄脚本、统一角色插画、配音、互动阅读、PDF 和视频；可阅读已完成作品，专属生成采用邀请制 - [更多介绍](https://github.com/AAAAaron/tongban-picture-book)
-
-#### apoet - [GitHub](https://github.com/apoet)
-* :white_check_mark: [Agent4API](https://agent4api.ecrfs.com/admin)：导入 Swagger 2.0 或 OpenAPI 3.x 文档，一键理解接口业务能力并生成 Tools、Skills 和 Agents；通过 MCP、OpenAI/Anthropic 兼容 API、内置 Chat 与嵌入式 Chat 对外提供服务，支持 Docker Compose 自托管部署 - [源码](https://github.com/apoet/Agent4API)
-
-#### K
-* :white_check_mark: [GoBoardcast](https://goboardcast.com)：AI 白板讲解视频工具，把任意主题生成可编辑白板，并录制摄像头、麦克风、光标讲解后导出 MP4
-
-#### howardz27 - [Github](https://github.com/howardz27)
-* :white_check_mark: [SummaGraph](https://www.summagraph.com/)：AI 信息图生成工具，粘贴任意形式的文本即可一键生成高质量信息图，内置 20 种视觉风格 × 20 种布局模板，支持系列模式一次生成多页风格连续的信息图，覆盖中英日韩等 9 种语言
-
-#### zhoujungis - [Github](https://github.com/zhoujungis)
-* :white_check_mark: [HALO 音乐广场](https://halo-music.pages.dev/)：多平台音乐搜索与播放，支持收藏和自建歌单，适配桌面和移动端 — 免费
-
-#### Alice - [Github](https://github.com/zengqingqing-cyber)
-* :white_check_mark: [紫微玄鉴](https://ziweixuanjian.com)：紫微斗数排盘工具，支持紫微排盘、合盘、大限流年运势分析，无需注册即开即用 — 免费
-
-#### iAmCorey - [Github](https://github.com/iAmCorey)
-* :white_check_mark: [Birth](https://github.com/iAmCorey/birth)：管理 Mac 启动项，显示每个自启项的开发者签名身份、标红伪装系统项，支持一键启停与安全删除 — 免费开源 macOS App
-
-#### jankarong
-* :white_check_mark: [Create PDF from Sheet](https://createpdffromsheet.com/)：将 Excel 转为 PDF，可在浏览器中预览分页、合并多个工作簿，文件不上传数据库、无需注册、无水印
-
-#### Hipepper - [Github](https://github.com/Hipepper)
-* :white_check_mark: [EgressGuard](https://github.com/Hipepper/EgressGuard)：持续监控 Mac 出口 IP 和国家/地区，一旦不符合可信规则就自动关闭 ChatGPT、Claude 等应用，避免账号被封 - [下载](https://github.com/Hipepper/EgressGuard/releases/tag/v1.0.0)
-
-#### 张文禄 - [GitHub](https://github.com/Python-IDE), [官网](https://pythonide.xin/)
-* :white_check_mark: [PythonIDE](https://apps.apple.com/app/id6753987304)：面向 iPhone 和 iPad 的原生 Python 3.14.6 开发工作台，可本地运行科学计算与 Notebook，并用 AI Agent 修改、运行和验证项目；还能用 Python 构建 MiniApp 原生界面、Widget 与自动化，内置 SSH、Git 和 iOS 系统能力 - [更多介绍](https://github.com/Python-IDE/PythonIDE-iOS)
-
-#### AaronConlon - [Github](https://github.com/AaronConlon)
-* :white_check_mark: [Codia](https://codia.i5lin.top/)：为文档、博客、社交分享和自动化场景生成精美的代码图片，提供 Playground 与渲染 API
-
-### 2026 年 7 月 29 号添加
-
-#### TopFrank - [GitHub](https://github.com/PHPfrank)
-* :white_check_mark: [网页视频港 WebVideoHarbor](https://phpfrank.github.io/web-video-harbor/)：免费开源的 macOS 网页媒体保存工具，通过 Chrome 扩展识别 MP4、WebM 与非加密 HLS/M3U8，并由本地助手完成下载 - [源码](https://github.com/PHPfrank/web-video-harbor)
-
-### 2026 年 7 月 28 号添加
-
-#### yuhoayu-arch - [Github](https://github.com/yuhoayu-arch)
-* :white_check_mark: [intro3d](https://intro3d.com/zh)：上传照片或自有 3D 模型，设置镜头动画和作品内容，发布可分享的 3D 展示页 — 无代码 3D 个人主页制作工具
-
-#### Mr.Baoboer(北京) - [Github](https://github.com/MrBaoboer/)
-* :white_check_mark: [薪跳 PayDance](https://paydance.vercel.app/)：轻量优雅的「实时工资」小软件，根据用户的薪资和上下班时间动态计算每一秒的收入增长，让劳动时间价值变得可视化 - [更多介绍](https://github.com/MrBaoboer/PayDance)
-* :white_check_mark: [氛寸 Fēn Cùn](https://github.com/MrBaoboer/FenCun)：轻量优雅的「香水决策」小程序，根据实时天气和出席场合，告诉你今天最适合喷哪瓶香水，以及怎样用得恰到好处 - [更多介绍](https://github.com/MrBaoboer/FenCun)
-
-#### pluone(北京) - [Github](https://github.com/pluone)
-* :white_check_mark: [独立星选](https://indie-star.pages.dev/)：从本仓库评论区的用户点赞和评论数据中筛选优质独立开发者项目 - [更多介绍](https://github.com/pluone/indie_star)
-
-#### surfacex-dev - [Github](https://github.com/surfacex-dev)
-* :white_check_mark: [OptPulse](https://optpulse.org)：F-1 留学生 OPT / STEM OPT 时间追踪与 EAD 审批预测工具，支持 Premium Processing 时长计算与关键日期提醒，免费无需注册
-
-### 2026 年 7 月 27 号添加
-
-#### JAY - [Github](https://github.com/yoga666996)
-* :white_check_mark: [AISeedance25](https://aiseedance25.app/)：输入文字或图片生成视频，单条最长 30 秒、4K 无水印，可上传参考图控制画面；基于 Seedance 2.5 模型
-
-#### leungwensen（成都）- [GitHub](https://github.com/leungwensen), [博客](https://leungwensen.com)
-* :white_check_mark: [OpenFiles](https://openfiles.pansysoft.app/)：AI 原生桌面文件管理器，可在一个应用中打开和编辑 350+ 种文件格式，覆盖图片、文档、代码、音视频、压缩包、Markdown、Jupyter Notebook、SQLite 数据库和 DWG/DXF CAD 图纸；文件查看与编辑默认在本地完成，支持 macOS 和 Windows - [更多介绍](https://leungwensen.com/blog/the-desktop-evolution-of-openfiles)
-
-#### tover wu - [Github](https://github.com/tover0314-w)
-* :white_check_mark: [OpenTypeless](https://www.opentypeless.com)：语音输入、转写与 AI 润色，任意应用内快捷键唤起；支持 BYOK、本地词典与多种语音/大模型服务商 — 跨平台，MIT 开源 - [更多介绍](https://github.com/tover0314-w/opentypeless)
-
-#### suio03(成都) - [Github](https://github.com/suio03)
-* :white_check_mark: [Scribix](https://scribix.io/)：上传音视频或粘贴 YouTube 链接，生成带说话人标记和时间戳的可编辑文字，并可导出字幕与文档
-
-#### zerx-lab - [Github](https://github.com/zerx-lab)
-* :white_check_mark: [FluxDown](https://fluxdown.zerx.dev)：多协议下载管理器，一个任务队列同时收 HTTP/FTP、BT 磁力、eD2K、HLS 和 DASH，IDM 式动态分段（下载途中继续切分剩余区间，慢节点不拖住收尾），装扩展后自动接管浏览器下载，Win/macOS/Linux/Android 全平台免费开源
-
-### 2026 年 7 月 26 号添加
-
-#### Maynor996 - [Github](https://github.com/Maynor996)
-* :white_check_mark: [算了么](https://suanlem.asia/)：八字四柱、三张牌塔罗与吠陀占星在线解读，支持保存历史记录并查看公开的方法说明
-
-#### zhengmingpei(济南) - [Bilibili](https://space.bilibili.com/32918983)
-* :white_check_mark: [FileTags](https://zhengmingpei.github.io/FileTags/)：文件标签分类检索与管理桌面软件，跨平台（Windows、Linux） - [更多介绍](https://www.bilibili.com/video/BV1EMjH6NEtE/)
-
-#### hwlvipone - [Github](https://github.com/hwlvipone)
-* :white_check_mark: [CelebrateYou](https://celebrateyou.app/)：AI 音乐生成器
-
-### 2026 年 7 月 24 号添加
-
-#### cocodot2026 - [GitHub](https://github.com/cocodot2026)
-* :white_check_mark: [cocodot LLM 降智检测](https://probe.cocodot.co/?utm_source=github&utm_medium=readme&utm_campaign=1c7)：LLM API「降智/偷换模型」检测（免费）：填入任意 OpenAI 兼容端点的 base_url 和临时 API Key，跑 6 项探针（模型声明、动态题、能力完整性等）生成分项报告；Key 仅用于当次检测、不落库不留存，检测方法[开源](https://github.com/cocodot2026/cocodot-llmprobe)；同一团队还做 OpenAI 兼容的 API 中转 [cocodot](https://cocodot.co/?utm_source=github&utm_medium=readme&utm_campaign=1c7)（支付宝充值）
-
-#### KKWANG4444 - [GitHub](https://github.com/KKWANG4444)
-* :white_check_mark: [AI快站模型质量检测](https://docs.aifast.hk/model-check/)：面向 OpenAI Compatible 接口的网页检测工具，输入公开 HTTPS 地址和临时 API Key，可检查模型声明、Token、动态题、SSE 与工具调用并生成分项报告；密钥仅用于当次检测，不写入数据库、缓存或日志
-
-#### ky3 - [Github](https://github.com/ky3-studio)
-* :white_check_mark: [ky3 Launcher](https://github.com/ky3-studio/ky3-Launcher)：原神第三方开源启动器，集游戏启动、抽卡记录分析、成就管理、养成规划于一体，WinUI 3 原生界面，免费无广告
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
