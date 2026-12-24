@@ -30,7 +30,62 @@
 
 ## 项目列表
 
+### 2026 年 12 月 25 号添加
+
+#### BeterXie - [GitHub](https://github.com/BeterXie)
+* :white_check_mark: [AI Price Memory](https://ai.pricememo.cn/?utm_source=cn_indie)：AI 订阅公开比价与 API 中转站实测雷达，聚合 1,055+ 店铺的 4.3 万+ 条 ChatGPT / Claude / Gemini / Cursor 实时报价并区分直充与成品号，每小时探活 35+ 中转站可用率、Prompt Cache 命中率与「鹈鹕测智」SVG，免登录可查 - [开源代码](https://github.com/BeterXie/ai_price_radar)
+
+#### bingoYB - [GitHub](https://github.com/bingoYB)
+* :white_check_mark: [仙人指路](https://nav.imbingo.top/?ref=1c7)：山水画风格的网址导航，天色随当地时间变化；收录 700 多个实用网站，每天自动检查失效链接，免费、无需注册
+
 ### 2026 年 12 月 24 号添加
+
+#### lixunemail-svg - [GitHub](https://github.com/lixunemail-svg)
+* :white_check_mark: [LiveFaceSwapAI](https://livefaceswapai.app)：无需本地 GPU 和 OBS 的云端实时 AI 摄像头工作台，支持实时换脸、风格化与虚拟试穿（X2.2 1080p、X2.2-Flash 720p 与 Vidu S3），可在浏览器内与 AI 角色实时语音视频通话；提供已上架 Chrome Web Store 与 Edge Add-ons 的虚拟摄像头插件及 macOS / Windows 桌面端，另有发布到官方 MCP Registry 的远程 MCP Server，注册送 60 秒免费体验额度，不录制不保存摄像头视频
+
+#### 小龙 - [GitHub](https://github.com/haoxiaolong1102)
+* :white_check_mark: [合流](https://heliuai.com/?utm_source=cn_indie&utm_medium=referral&utm_campaign=heliu_1224)：为 AI 创作者按设备整理软件和开源 Skills，支持发布项目、邀请搭档，在共享工作室分工和验收作品 - [更多介绍](https://heliuai.com/about)
+
+#### HiferAI - [GitHub](https://github.com/HiferAI)
+* :white_check_mark: [HIFER 霍兰德职业兴趣工作表](https://fermatmind.hifer.ai/career/interest-worksheet/)：输入六项兴趣分数生成三字代码，对照两个职业的日常任务，制定一份试做计划。无需注册，可在本地导出文本或保存为 PDF
+
+#### 轻简工具实验室 - [GitHub](https://github.com/zll1159073975-beep)
+* :white_check_mark: [一图多版](https://qingjian-yitu-demo.fruitycanal64.chatgpt.site/)：免安装的离线图片批量处理工具，在浏览器本地多规格裁切与补边，支持 JPG、PNG、WebP 和 ZIP 打包导出，不上传图片。V0.1 桌面离线版一次购买 ¥29.90，AI 辅助开发
+
+#### zhangglnuo-art(香港) - [Github](https://github.com/zhangglnuo-art)
+* :white_check_mark: [AllSwap Address Validator](https://allswap.io/tools/address-validator)：纯浏览器端多链加密地址与 Memo/Tag 格式校验工具，支持 EVM (EIP-55)、BTC、TRON、Solana、TON、XRP 等 12 条主网链的本地校验与跨链地址防碰撞检测，免登录零网络请求 - [开源代码](https://github.com/allswapio/multichain-memo-address-validator)
+
+#### qtxsnwwb - [GitHub](https://github.com/qtxsnwwb)
+* :white_check_mark: [山河岁时](https://shanhesuishi.pages.dev)：中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等九座古都逛街；免费，不用注册 - [源码](https://github.com/qtxsnwwb/shanhesuishi)
+
+#### Linky-AIinlink - [GitHub](https://github.com/Linky-AIinlink)
+* :white_check_mark: [Surprise Gifty](https://surprisegifty.com/)：在线惊喜礼物服务平台，可挑选鲜花、泰迪熊、巧克力、圣诞树等虚拟礼物，添加个性化文字和照片精美包装后生成私密链接发给对方
+
+#### 星幕礼台 - [GitHub](https://github.com/yitiaodayu8885)
+* :white_check_mark: [星幕礼台](https://zhuankuai.com/o/bread/uBDPtS5JA)：Windows 离线年会抽奖工具，支持 1–2000 人、双联号码券和按编号核对领奖，固定 12 人示例可免费试用，标准版 19.90 元（AI 辅助开发）
+
+#### yinvoke - [GitHub](https://github.com/yinvoke)
+* :white_check_mark: [AirPords](https://github.com/yinvoke/airpords)：让安卓手机也能像 iPhone 一样管理 AirPods，支持连接弹窗、电量显示、降噪切换、均衡器、手势设置和桌面小组件。免费、开源、无广告、无需 root（完整控制功能需要 Android 17+，视设备兼容性而定）。
+
+#### landy20xx-design - [GitHub](https://github.com/landy20xx-design)
+* :white_check_mark: [拾片](https://picksheet-raw.aliveeave512.chatgpt.site/?src=tools)：摄影师选片核对工具，粘贴客户报号，在本机匹配 RAW 和 JPG，双机重号手动选机位，漏号和重复号分开列出，免注册 - [离线版与使用说明](https://github.com/landy20xx-design/picksheet-lite)
+
+#### 剪辑师工具箱 - [GitHub](https://github.com/Tahoe0412)
+* :white_check_mark: [短视频报价台](https://clip-quote-studio.ztq20050412.chatgpt.site/)：剪辑报价计算器，按预算和目标时薪反推可用的改稿分钟数，生成可复制的客户沟通示例。网页免费免登录，另有 19.90 元的电脑离线版可导出正式报价单
+
+#### lizhengbio - [GitHub](https://github.com/lizhengbio)
+* :white_check_mark: [Adobe Alternatives](https://adobealternatives.com/)：开源创意软件目录，可按用途、支持平台和开发阶段对比 7 款工具，涵盖修图、矢量绘图、PDF 处理等工作，免费免登录浏览
+
+#### ll848388618-web - [GitHub](https://github.com/ll848388618-web)
+* :white_check_mark: [选片对单助手](https://zhuankuai.com/o/bread/uLVmF8LbO)：给摄影师用的离线工具，双人版免费合并两份数字片号，完整版 9.90 元买断，可核对最多 12 人的选片清单、标出重号和漏片、估算加选费并生成客户确认单（AI 辅助开发）
+
+#### Lyra Wang - [Github](https://github.com/Lyrapower)
+* :white_check_mark: [RELAE](https://lyrapower.github.io/bodymap/)：三维人体疼痛记录工具，转动人体点出疼的位置，逐层看皮肤、肌肉和骨骼，复诊时生成一页给医生看的摘要；免注册，记录只存在本机，断网可用，只做记录不做诊断 - [源码](https://github.com/Lyrapower/bodymap)
+* :white_check_mark: [地球Online 玩家指南](https://lyrapower.github.io/Lyrapower/earth-online-guide/)：七本古籍的手机阅读器，收《道德经》《孙子兵法》《山海经》《庄子》等原文，部分有英译对照和朗读，可配雨声定时关闭；免注册，可离线 - [源码](https://github.com/Lyrapower/earth-online-guide)
+* :white_check_mark: [Voice Garden](https://lyrapower.github.io/voice-garden/)：声音可视化网页，十万个粒子跟着你的声音或音乐流动，可以存成一张明信片；在浏览器里运行，声音不上传 - [源码](https://github.com/Lyrapower/voice-garden)
+
+#### Huangtao Drama - [GitHub](https://github.com/huangtaolive)
+* :white_check_mark: [Awesome AI Short Drama](https://huangtaolive.github.io/awesome-ai-short-drama/)：2026 中文 AI 短剧与入画动态漫开源导览站，按科幻末世、东方仙侠、都市逆袭整理百集片单并提供简/繁/英三语及 llms.txt 检索，打开即看免注册
 
 #### Xin - [Github](https://github.com/xinest)
 * :white_check_mark: [Partial Quote Approval](https://scope-change-decision-builder.pages.dev/partial-approval/?utm_source=cn_indie&utm_medium=referral&utm_campaign=freelance_tools&utm_content=cn_indie_approval)：客户只同意部分报价时，逐项标记已同意、已拒绝和待确认的工作，自动算出可以开工的金额并生成英文确认邮件，免费免注册
@@ -1791,7 +1846,6 @@
 * :white_check_mark: [Inboxly](https://actnow.dev/zh/inboxly)：Mac 邮件 App，Gmail、iCloud、QQ 邮箱、163 收进一个收件箱，等你回的信排最前，摘要和回信由本机模型写；15 天免费试用，之后一次买断
 * :white_check_mark: [AudioSmith](https://actnow.dev/zh/audiosmith)：Mac 本机语音工作室，朗读、克隆音色、做有声书、给视频配另一种语言，下载模型后离线可用，免费开源 - [开源代码](https://github.com/hehehai/AudioSmith)
 * :white_check_mark: [VoxtMini](https://actnow.dev/zh/voxtmini)：Mac 语音输入，在任何 App 里按右 Option 说话，本地模型转成文字、翻译或改写，支持中英日，免费开源 - [开源代码](https://github.com/hehehai/VoxtMini)
-* :white_check_mark: [Auralink](https://actnow.dev/zh/auralink)：Mac 语音输入，按 fn 说话，用你自己的豆包、阿里云、阶跃星辰等密钥，整理好的文字直接出现在光标处，免费开源 - [开源代码](https://github.com/hehehai/Auralink)
 
 #### lrj982795268-arch - [GitHub](https://github.com/lrj982795268-arch)
 * :white_check_mark: [今天吃什么](https://jinrichishenme.xyz/)：家庭配餐工具，可以按冰箱里的食材找菜，选好早午晚餐后，把几顿饭要买的东西合成一张清单
@@ -3711,48 +3765,6 @@
 
 #### 明大森 - [Github](https://github.com/mingdasen)
 * :white_check_mark: [Vault Keeper](https://github.com/mingdasen/vault-keeper)：Obsidian vault 自动运维插件：定时检测断链、孤儿笔记、空笔记并生成健康报告，只读不改库
-
-### 2026 年 8 月 26 号添加
-
-#### Justin Gao - [Github](https://github.com/encyc)
-* :white_check_mark: [灵器AI](https://lingqiai.art)：多 Agent 协作的 AI 长篇小说创作工具，像一间 AI 编辑部：总编 Agent 统筹世界观、人物、大纲、导演、写手、审校 6 位专属 Agent 分工出稿，角色设定与伏笔写入文件式知识库防止幻觉，几十万字连载人物、剧情前后一致，网页打开即用，另有桌面客户端
-
-#### Corey - [Github](https://github.com/iamcorey)
-* :white_check_mark: [Wake](https://github.com/iamcorey/wake)：Coding Agent 本地会话管理器，按 Agent 和项目浏览全部会话，全文搜索命中后直接跳到对应消息，也可回到原项目目录继续会话；支持 Claude Code、Codex、Copilot CLI、Cursor、OpenCode、Kiro、Gemini CLI 等 — 免费开源桌面应用，支持 macOS、Windows、Linux
-
-#### 张波(北京) - [GitHub](https://github.com/Mr-ZhangBo)
-* :white_check_mark: [EasyDown](https://easydown.org/)：粘贴 TikTok、YouTube、Twitter/X、抖音、小红书、哔哩哔哩等公开视频链接即可下载，可选可用格式保存 — 免费在线工具，无需登录或安装软件
-
-#### 刀刀 - [Github](https://github.com/sfss5362)
-* :white_check_mark: [EngABC](https://chromewebstore.google.com/detail/nccmmlcobgkhlihlgjmlcdpgiinfhedl)：YouTube 双语字幕精听，支持逐句定位、单句循环和变速播放 — Chrome 插件
-
-#### Dkphhh - [Github](https://github.com/dkphhh)
-* :white_check_mark: [Read PDF Aloud](https://readpdfaloud.com)：PDF 朗读器，也支持 TXT、MD、EPUB、MOBI、AZW3、DOCX 等主流文档格式，支持 120+ 种语言，有 600+ 种音色可以选择
-* :white_check_mark: [Video to Text](https://video2text.net)：视频转文字，支持 CSV、TXT、SRT、VTT 四种导出格式，可以附带时间戳和说话人标签，支持 99 种语言，除上传文件外也支持 YouTube、TikTok、Instagram 等社交媒体平台视频链接
-
-#### Nitin Gurbani - [Github](https://github.com/Ritavidhata)
-* :white_check_mark: [Formatho](https://formatho.com)：134 个免费开发者工具合集（JSON/YAML/CSV 格式化、JWT 解码、SQL 格式化、哈希生成等），全部浏览器本地处理，无上传无注册，开源（MIT）
-
-#### Jay - [Github](https://github.com/chenminjie24)
-* :white_check_mark: [AI 室内设计](https://ai-room.design/)：上传房间照片生成多种风格的装修设计，装修前即可预览效果
-
-### 2026 年 8 月 25 号添加
-
-#### zhoujun(深圳) - [Github](https://github.com/zhoujungis), [博客](https://zhoujungis.github.io/)
-* :white_check_mark: [Halo 音乐](https://github.com/zhoujungis/halo_music)：音乐播放与下载工具，推出 Electron 桌面客户端（Windows）与安卓 APP，统一多平台音乐搜索、播放、歌词和歌单导入，支持离线缓存
-
-### 2026 年 8 月 24 号添加
-
-#### 张波 - [Github](https://github.com/Mr-ZhangBo)
-* :white_check_mark: [CreateForge AI](https://createforgeai.com/)：AI 图像与视频生成工作台，接入 17 个模型，支持 Seedance 2.5、Veo 3.1 等模型的文生图、图生图、文生视频和图生视频，提供积分报价、任务中心与私有媒体库
-
-#### EthanYoQ - [Github](https://github.com/EthanYoQ)
-* :white_check_mark: [书童 Pagekin（原 AI 小说作家）](https://github.com/EthanYoQ/AI-Novel-Writer)：开源免费的 AI 小说写作桌面软件，将设定、章节蓝图、正文、审稿和定稿放在同一项目，支持拆解仿写、续写和改写，内容由作者确认；提供 Windows/macOS 安装包，可自配 Ollama 或云端模型，另有独立的早期 DeepSeek Harness 插件预览
-* :white_check_mark: [InvoiceFlowAI 发票管家](https://github.com/EthanYoQ/Invoice-Downloader)：开源发票整理与报销准备软件，从 QQ/163 邮箱批量收集 PDF/OFD/XML 发票，OCR 识别、分类归档并导出 Excel，不确定结果留给人工复核；提供 Windows/macOS 桌面版与独立 DeepSeek Harness 插件
-* :white_check_mark: [轻语输入 / Whisper Input](https://github.com/EthanYoQ/whisper-input)：中文 AI 语音输入工具，按全局快捷键即可将口述整理为去口头语、正式汇报或邮件格式，支持自动转成英文与自定模型
-
-#### Darren(深圳) - [Github](https://github.com/darren562)
-* :white_check_mark: [Froging AI](https://froging.ai)：AI 视频与图片生成平台，在同一工作台调用 Kling 3.0、Veo 3.1、MiniMax H3 等模型将文字或图片转为高清内容，支持免费开始与无水印导出
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
