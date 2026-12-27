@@ -32,10 +32,55 @@
 
 ### 2026 年 12 月 27 号添加
 
+#### Yen-Chieh Chen - [GitHub](https://github.com/yenchieh)
+* :white_check_mark: [漫译 Manyi](https://manyi.ai)：日文漫画翻译工具，上传图片就能翻成简体或繁体中文，自动去字、嵌字，翻得不顺的地方可以直接在网页上改。试一页免注册，注册后每周免费 20 页，专业版每月 US$8
+
+#### youyinian288 - [GitHub](https://github.com/youyinian288)
+* :white_check_mark: [Easy Seal 电子印章与 PDF 盖章工坊](https://seal.oncebench.com/)：浏览器本地离线电子印章制作与 PDF 骑缝章工具，支持 7 语种模板、实拍红章抠图、1:1 毫米 DXF 矢量导出与 MCP 接入，免登录、文件绝不上传服务器，核心代码 MIT 开源 - [开源仓库](https://github.com/youyinian288/easy-seal-opensource)
+* :white_check_mark: [EasySeal（电子公章大师 iOS / iPad / Mac）](https://apps.apple.com/cn/app/id1539241240)：纯本地离线运行的原生电子印章与 PDF 签章 App，支持拍照抠取实体印章、多页骑缝章与 Apple Pencil 手写签名，核心代码 GPL-3.0 开源可审计 - [开源仓库](https://github.com/youyinian288/EasySeal-ios-opensource)
+
+#### zuythu3-sudo - [Github](https://github.com/zuythu3-sudo)
+* :white_check_mark: [SlidePeel](https://zuythu3-sudo.github.io/slidepeel/?mode=single&lang=zh)：在课件截图、PDF 或图片型 PPT 里点选一行改字，导出后还能在 PowerPoint 里继续编辑。免费开源，浏览器本地处理 - [源码和示例](https://github.com/zuythu3-sudo/slidepeel/blob/main/README.zh-CN.md)
+
+#### Vanilla99 - [GitHub](https://github.com/Vanilla99)
+* :white_check_mark: [313 周后](https://vanilla99.github.io/313weeks/)：对照 2021 和 2027 年日历，查出双休调休下班休互换的 18 天，可保存单日卡片、打印月历和下载 3D 卡座模型 - [制作说明](https://github.com/Vanilla99/313weeks)
+
+#### tomkluas - [Github](https://github.com/tomkluas)
+* :white_check_mark: [迷宫生成器](https://maze.sevru.com/zh/generator)：可打印的迷宫练习纸制作工具，自选难度和版式，导出带答案的 PDF，适合课堂和亲子活动
+
+#### yzqzy - [Github](https://github.com/yzqzy)
+* :white_check_mark: [格子研究 gezilabs](https://gezilabs.com)：A 股产业链研究工具，按上中下游环节查个股、ETF 与龙头归属，输入代码或公司名反查所属产业链，景气日志按政策、价格、订单、产能、业绩整理产业事实并附来源，盘后日更产业景气日报；另有 10 个只读 MCP 工具，接入 Claude Desktop、Cursor 即可在对话里查链与检索日志，匿名可看链目录与日报，登录送 7 天试用 - [接入文档](https://gezilabs.com/docs)
+
+#### Maffiay - [GitHub](https://github.com/Maffiay)
+* :white_check_mark: [2027 年终奖盲区·电商ROAS·春招Offer 精算台](https://maffiay.github.io/cn-2027-finance-career-toolkit/)：免登录纯本地浏览器精算工具，一次涵盖 2027 年终奖 6 档计税盲区最优拆分、7 大电商平台含退货率悬崖的真实保本 ROAS 曲线，以及北上广深杭等 9 城多 Offer 五险一金税后总包对比；核心网页版与 Node.js CLI 按 MIT 开源永久免费，数据不出浏览器，另有可选离线 Excel 增强套件 - [开源仓库](https://github.com/Maffiay/cn-2027-finance-career-toolkit)
+
+#### Map of Dishes 团队
+* :white_check_mark: [Map of Dishes 世界美食地图](https://mapofdishes.com/zh/)：出发前按城市找特色菜，点开看当地写法、主要食材和来历，到了餐馆可以对着菜单认菜。已整理 183 个国家和地区的 3,218 道菜，网页版免登录、免费浏览。由项目方授权，使用 Codex 辅助整理和投稿
+
+#### LiveGen 团队
+* :white_check_mark: [LiveGen VTuber Maker](https://livegen.ai/tools/live-vtuber-maker)：主播在浏览器里选好内置 Live2D 角色，打开摄像头就能用表情驱动角色，再用 OBS 窗口采集开播。内置角色免费，画面带水印，定制角色按积分收费
+
+#### AprogrammingEnthusiast - [GitHub](https://github.com/AprogrammingEnthusiast)
+* :white_check_mark: [X破茧（xdeCocoon）](https://xdecocoon.com/)：X 长文阅读导航，免登录按行业找文章，查看中英文摘要，比较累计收藏与每日净增。由开发者使用 Codex 辅助开发并投稿
+
+#### 点齐工具
+* :white_check_mark: [点齐](https://dianqitools.snappy-grape-3368.chatgpt.site/)：文件编号查漏工具，输入应有范围和收到的编号，即使文件总数没少，也能列出缺号和重号。网页免费免登录，每次最多试算 30 个编号，可复制结果。Windows 离线版可按文件名批量清点，1.0 版计划售价 9.90 元，暂未开售。由 OpenAI Codex 协助开发并投稿
+
+#### Nuff5a1d - [GitHub](https://github.com/Nuff5a1d)
+* :white_check_mark: [大千羊毛](https://kamisama.si/)：午饭选餐微信小程序，把附近愿意吃的几道菜填进菜单，投一镖或转动滚轮选一道，无需下单，另有餐饮、出行等优惠推广入口。开发者授权 OpenAI Codex 协助投稿
+
+#### ymh3077158041-bot
+* :white_check_mark: [合单](https://github.com/ymh3077158041-bot/shop-order-check)：门店交班 CSV 离线核对工具。比如两张表把同一单记成 18.90 元和 19.90 元，工具会同时标出两条记录的文件名和行号，这两条都暂不计入合计。支持 20 份文件，区分跨店同号、重复和退款。下载单个 HTML 即可免费使用，可另行委托适配收银系统导出格式。由 OpenAI Codex 辅助开发并投稿
+* :white_check_mark: [山海会场](https://ymh3077158041-bot.github.io/stage-desk/)：可离线使用的免费活动大屏。单屏全屏时，迎宾、倒计时、随机点名和谢幕用数字键切换。投影只显示舞台，操作台可标记缺席、补选并导出记录。自带 12 人彩排，正式名单单独管理 - [更多介绍](https://github.com/ymh3077158041-bot/stage-desk)
+
+#### Wen - [Github](https://github.com/coderWenzi)
+* :white_check_mark: [Genjutsu AI](https://genjutsu.video)：AI 视频人物与物体替换工具，上传原视频和参考图即可替换人物、服装或产品，同时保留原有动作与镜头；按次购买积分包、无订阅，积分不过期，生成失败自动退回积分
+
 #### 2548203147-debug - [GitHub](https://github.com/2548203147-debug)
 * :white_check_mark: [运费核对台](https://waybill-audit.cappedwalrus128.chatgpt.site/)：电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿
 
 #### 知数 AI - [GitHub](https://github.com/clj53214-sketch)
+* :white_check_mark: [核价台](https://zhuankuai.com/o/bread/u9u9GOEuE)：离线报价单核对工具，从 Excel 或 WPS 粘贴两版明细，按固定编号查增删、改价和换规格，逐行复算小计并标出错额，导出三页 Excel 报表。每版最多 3000 行，6.90 元买断
 * :white_check_mark: [回棚单](https://zhuankuai.com/o/bread/u25OR4wDQ)：配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿
 
 ### 2026 年 12 月 26 号添加
@@ -3607,57 +3652,6 @@
 
 #### yvonuk - [Github](https://github.com/yvonuk), [推特](https://x.com/mcwangcn)
 * :white_check_mark: [Jev.StockAI.Trade](https://jev.stockai.trade/)：基于 Jev 模型的 AI 选股工具，专注中国 A 股，免费无广告
-
-### 2026 年 9 月 22 号添加
-
-#### xiaoyaohou19910610-bit - [Github](https://github.com/xiaoyaohou19910610-bit)
-* :white_check_mark: [精选副业](https://jingxuan-fuye.pages.dev/)：免费中文副业案例库，可按平台、项目和技能筛选，查看成绩口径、适配条件与原帖入口；附无需登录的副业方向测评 - [方向测评](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/)
-
-#### Jun(上海) - [Github](https://github.com/2456868764)
-* :white_check_mark: [Jev Guide](https://jev.guide/)：发现 Jev 的真实应用。从官方发布到真实演示，在一个地方探索 TypeSafe Jev。按行业寻找用例，查看 X 原帖截图，并直接在站内播放原视频
-
-#### Albert(美国) - [Github](https://github.com/Albert-Weasker/niubigeo)
-* :white_check_mark: [NiubiGeo](https://niubigeo.ai/)：NiubiGEO 帮助 AI、SaaS、DevTools 和开源项目检测并提升在 ChatGPT、Perplexity、Google AI 等 AI 搜索与问答场景中的品牌可见度 - [更多介绍](https://niubigeo.ai/)
-
-#### jimmy0256 - [Github](https://github.com/jimmy0256)
-* :white_check_mark: [ReelMuse](https://reelmuse.app/ai-dance-generator/)：无需编写提示词，选好舞蹈模板、上传照片即可生成舞蹈视频
-
-#### magicapple123 - [Github](https://github.com/magicapple123)
-* :white_check_mark: [简历通 ResumeForge](https://magicapple123.github.io/ResumeForge-official/)：本地运行的 AI 求职工作台，简历生成、岗位采集、投递追踪、面试复盘全流程，数据只存本机不上传，Windows 一键启动，开源免费 - [查看仓库](https://github.com/magicapple123/ResumeForge)
-
-#### tancky777 - [Github](https://github.com/tancky777)
-* :white_check_mark: [Tancky AI](https://tancky.io/)：AI 图片合成与照片融合工具（免费），把多张图片拼合、混合成一张，浏览器打开即用
-
-#### Jammy(上海) - [Github](https://github.com/chenminjie24)
-* :white_check_mark: [What Can Jev Do](https://whatcanjevdo.com/)：Jev 模型的用法与项目收集站，汇总大家用 Jev 做出的实际案例、思路和代码示例
-
-#### jian950718 - [Github](https://github.com/jian950718)
-* :white_check_mark: [听成文 AI](https://tingchengwen.com)：本地运行的音视频转写与摘要工具，粘贴 B 站 / 抖音链接或拖入本地文件，生成带时间轴的文稿、SRT / VTT 字幕和 AI 摘要，支持批量处理与说话人区分，文件和结果都不上传云端 — Windows 桌面软件
-
-#### GK - [Github](https://github.com/Charlielyo)
-* :white_check_mark: [GKMix](https://gkmix.com)：海外 VPS、AI 工具订阅与海外支付的实测指南站，每篇都跑真实数据并公开账单，不适合谁会直接写明
-
-### 2026 年 9 月 21 号添加
-
-#### NPH - [Github](https://github.com/BNHP-creater)
-* :white_check_mark: [MLUE](https://mlue.cn/)：面向多平台创作者的个人主页与工作台，把链接、作品和联系方式整理成一个可分享页面 - [更多介绍](https://mlue.cn/link-in-bio)
-
-#### 犀利豆 - [Github](https://github.com/diaozxin007)
-* :white_check_mark: [SummarizeVideoToText](https://summarizevideototext.com/zh)：视频转文字工具，粘贴 YouTube、TikTok、Instagram、X 的链接就能拿到带时间戳的章节摘要和完整字幕稿，每句都能点回原视频对应的那一秒，免注册试用 - [Chrome 扩展](https://summarizevideototext.com/zh/chrome-extension) - [Obsidian 插件](https://summarizevideototext.com/zh/obsidian-plugin)
-
-#### FlickerMi - [Github](https://github.com/FlickerMi), [博客](https://notemi.cn)
-* :white_check_mark: [MelodyTrace](https://melodytrace.com/)：MP3 转 MIDI 工具（免费）：把声音，写成可编辑的音符 - [更多介绍](https://melodytrace.com/zh#features)
-
-#### stormbuf - [Github](https://github.com/stormbuf)
-* :white_check_mark: [拼豆猫师傅-拼豆图纸工坊](https://github.com/user-attachments/assets/bbd960f3-3431-4123-a715-12fb1f29957a)：把照片变成拼豆图纸的微信小程序，自动降色并标出每个格子该用哪个色号，转图在手机本地完成、原图不出设备
-
-### 2026 年 9 月 20 号添加
-
-#### monsoonw - [Github](https://github.com/monsoonw)
-* :white_check_mark: [阅古文](https://yueguwen.com)：古籍阅读网站，把注释和译文对照原文逐句排布，并补充必要的历史背景；选中原文或注释可免费调用 AI 翻译与讲解，浏览器打开即用，手机上也能阅读
-
-#### DDTer - [Github](https://github.com/DDTer)
-* :white_check_mark: [NeatCompress](https://yasuo.app)：音视频、PDF 和图片的批量压缩工具，用 WebCodecs 硬件加速与 WASM 双引擎在本地处理，文件不上传服务器；支持指定目标大小（微信 25MB/100MB、Discord 10MB/50MB 等）、无损合并、裁剪与转 GIF - [国际站](https://neatcompress.com)
 
 ## 👉 2018 ~ 2026 年收录的项目在[这里单独一册](./.github/pages/README-Earlier-Projects.md)
 
