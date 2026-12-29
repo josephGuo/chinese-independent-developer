@@ -18,6 +18,15 @@ Issue 和 PR 里偶尔有人提交一些不错的东西，但打开一看，不�
 
 ### 2026 年 12 月 29 号添加
 
+#### Zenty - [GitHub](https://github.com/Zenty-Me)
+* :white_check_mark: [SubKit](https://www.subkit.cc/ai-account.html)：第三方 AI 会员代充与成品号选购站，汇总 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok 与 Codex 点数等 31 个规格的参考价、核价日期和售后边界，选中后到 shop.subkit.cc 自助下单
+
+#### AI CLUB - [GitHub](https://github.com/aiclub-center)
+* :white_check_mark: [AI CLUB 比价网](https://aiclub.center)：免费免登录的 AI 订阅与大模型 API 比价工具箱：每日追踪 163 国 App Store 官方低价、3,400+ API 中转站费率，附 100% 浏览器纯本地 API 测速、ChatGPT Session 解析与免鉴权公开 MCP 接口 - [开源仓库](https://github.com/aiclub-center/ai-subscription-prices)
+
+#### SeedCueStudio
+* :white_check_mark: [Two Game Audio Checks](https://seedcuestudio.itch.io/two-game-audio-checks)：游戏音效试听工具，在浏览器里选 2–6 个短 WAV，按每秒 3、6 或 10 次试听单声重复与多声轮换，查看相邻两次播放最多重叠多少毫秒。免费、免登录，文件留在本地
+
 #### kyle641320 - [GitHub](https://github.com/kyle641320)
 * :white_check_mark: [TMF（True Memory Fragments）](https://github.com/kyle641320/true-memory-fragments)：开源的 AI 编程辅助工具，OpenClaw 插件能在写入前指出读过的依赖源码哪里变了，让助手先重读，再决定是否改稿。另提供本地 MCP 检索 - [中文演示](https://github.com/kyle641320/true-memory-fragments/blob/master/README.zh-CN.md)
 
